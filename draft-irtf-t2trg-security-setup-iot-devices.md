@@ -29,7 +29,7 @@ author:
   region: ''
   code: ''
   country: ''
-  email: sarikaya@ieee.org
+  email: sarikaya2012@gmail.com
 - ins: D. Garcia-Carrillo
   name: Dan Garcia-Carrillo
   org: University of Oviedo
